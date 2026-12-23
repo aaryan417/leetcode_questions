@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/aaryan417/leetcode_questions/tree/master/0206-reverse-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/aaryan417/leetcode_questions/tree/master/1019-next-greater-node-in-linked-list) |
 ## Stack
 |  |
@@ -45,4 +46,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aaryan417/leetcode_questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/aaryan417/leetcode_questions/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
