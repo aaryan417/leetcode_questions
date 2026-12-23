@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/aaryan417/leetcode_questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/aaryan417/leetcode_questions/tree/master/0206-reverse-linked-list) |
 | [1019-next-greater-node-in-linked-list](https://github.com/aaryan417/leetcode_questions/tree/master/1019-next-greater-node-in-linked-list) |
 ## Stack
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/aaryan417/leetcode_questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aaryan417/leetcode_questions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## String
 |  |
@@ -33,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0160-intersection-of-two-linked-lists](https://github.com/aaryan417/leetcode_questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aaryan417/leetcode_questions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
